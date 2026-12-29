@@ -1,4 +1,4 @@
-### Hi, I'm jamez243
+### James here,
 
 I build small tools for Windows and for my own servers, mostly in Rust and Python.
 
