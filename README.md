@@ -5,7 +5,7 @@ I build small tools for Windows and for my own servers, mostly in Rust and Pytho
 | Project | What it does |
 |---|---|
 | [**Voice Type**](https://github.com/jamez243/voice-type) | Hold a key, talk, and your words appear in any Windows app. It can run fully on your own PC. |
-| [**Smooth**](https://github.com/jamez243/smooth) | A new taskbar, Start menu and quick settings for Windows 11. My fork of [fursonek/smooth](https://github.com/fursonek/smooth). |
+| [**Satinbar**](https://github.com/jamez243/smooth) | A new taskbar, Start menu and quick settings for Windows 11. My fork of [fursonek/smooth](https://github.com/fursonek/smooth). |
 | [**HomeBrew AppGlue**](https://github.com/jamez243/homebrew-appglue) | Lists what your homemade apps are made of and tells you when a part has a known flaw. |
 | [**Thermal light**](https://github.com/jamez243/thermal-light) | A Lean proof of what a set of light readings can't tell you. A research draft, [open for review](https://github.com/jamez243/thermal-light/issues/1). |
 
