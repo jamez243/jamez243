@@ -1,6 +1,6 @@
 ### James here,
 
-I build small tools for Windows and for my own servers, mostly in Rust and Python.
+Network / System Engineer by trade. Utilizing AI I like to build small tools for Windows and for my own servers, mostly in Rust and Python.
 
 | Project | What it does |
 |---|---|
